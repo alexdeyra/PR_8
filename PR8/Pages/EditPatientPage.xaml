@@ -1,0 +1,44 @@
+﻿<Page x:Class="PR8.Pages.EditPatientPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Height="500" Width="600"
+      Title="Редактирование пациента"
+      Background="White">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Редактирование информации о пациенте" 
+                   FontSize="18" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <StackPanel Grid.Row="1" Width="400" HorizontalAlignment="Center">
+
+            <TextBlock Text="Фамилия:" FontWeight="Bold" Margin="0,0,0,5"/>
+            <TextBox x:Name="LastNameTextBox" Height="25" Margin="0,0,0,15"/>
+
+            <TextBlock Text="Имя:" FontWeight="Bold" Margin="0,0,0,5"/>
+            <TextBox x:Name="NameTextBox" Height="25" Margin="0,0,0,15"/>
+
+            <TextBlock Text="Отчество:" FontWeight="Bold" Margin="0,0,0,5"/>
+            <TextBox x:Name="MiddleNameTextBox" Height="25" Margin="0,0,0,15"/>
+
+            <TextBlock Text="Телефон:" FontWeight="Bold" Margin="0,0,0,5"/>
+            <TextBox x:Name="PhoneTextBox" Height="25" Margin="0,0,0,20"/>
+
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Сохранить изменения" Click="SaveButton_Click" 
+                    Background="Green" Foreground="White" FontWeight="Bold"
+                    Padding="20,10" Margin="0,0,20,0"/>
+            <Button Content="Отмена" Click="CancelButton_Click" 
+                    Background="Red" Foreground="White" FontWeight="Bold"
+                    Padding="20,10"/>
+        </StackPanel>
+
+    </Grid>
+</Page>
